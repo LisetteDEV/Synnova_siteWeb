@@ -1,49 +1,76 @@
 <!doctype html>
 <html lang="fr" class="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Synnova Tocloe | Animatrice, Actrice & Entrepreneure</title>
-    <meta name="description" content="Découvrez le portfolio web de Synnova Belvine Kybarance Tocloe, animatrice d'événements, actrice et entrepreneure basée au Bénin. Une immersion dans son univers créatif et professionnel." />
-    <meta name="keywords" content="Synnova, Tocloe, Animatrice, Actrice, Bénin, FIAB, Entrepreneure, Influenceuse" />
-    
-    <!-- Open Graph -->
-    <meta property="og:title" content="Synnova Tocloe | Portfolio Officiel" />
-    <meta property="og:description" content="Explorez l'univers créatif de Synnova, animatrice et entrepreneure." />
-    <meta property="og:type" content="website" />
-    
-    <!-- Preconnect to Google Fonts if used -->
-    <!-- Anti-FOUC: apply saved theme before React loads -->
-    <script>
-      (function() {
-        var saved = localStorage.getItem('synnova-theme');
-        var html = document.documentElement;
-        if (saved === 'light') {
-          html.classList.remove('dark');
-          html.classList.add('light');
-          html.style.background = '#ffffff';
-        } else {
-          html.classList.add('dark');
-          html.classList.remove('light');
-          html.style.background = '#1A1A1A';
-        }
-      })();
-    </script>
-    <style>
-      html { background: #1A1A1A; }
-      html.light { background: #ffffff; }
-      body { background: transparent; }
-      @font-face { font-family: 'Playfair Display'; font-display: swap; }
-      @font-face { font-family: 'DM Sans'; font-display: swap; }
-      @font-face { font-family: 'Kaushan Script'; font-display: swap; }
-      @font-face { font-family: 'Inter'; font-display: swap; }
-    </style>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Synnova Tocloe | Animatrice, Actrice & Entrepreneure</title>
+  <meta name="description"
+    content="Découvrez le portfolio web de Synnova Belvine Kybarance Tocloe, animatrice d'événements, actrice et entrepreneure basée au Bénin. Une immersion dans son univers créatif et professionnel." />
+  <meta name="keywords" content="Synnova, Tocloe, Animatrice, Actrice, Bénin, FIAB, Entrepreneure, Influenceuse" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Synnova Tocloe | Portfolio Officiel" />
+  <meta property="og:description" content="Explorez l'univers créatif de Synnova, animatrice et entrepreneure." />
+  <meta property="og:type" content="website" />
+
+  <!-- Preconnect to Google Fonts if used -->
+  <!-- Anti-FOUC: apply saved theme before React loads -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem('synnova-theme');
+      var html = document.documentElement;
+      if (saved === 'light') {
+        html.classList.remove('dark');
+        html.classList.add('light');
+        html.style.background = '#ffffff';
+      } else {
+        html.classList.add('dark');
+        html.classList.remove('light');
+        html.style.background = '#1A1A1A';
+      }
+    })();
+  </script>
+  <style>
+    html {
+      background: #1A1A1A;
+    }
+
+    html.light {
+      background: #ffffff;
+    }
+
+    body {
+      background: transparent;
+    }
+
+    @font-face {
+      font-family: 'Playfair Display';
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'DM Sans';
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Kaushan Script';
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-display: swap;
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
 </html>
